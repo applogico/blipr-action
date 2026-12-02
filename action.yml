@@ -43,7 +43,7 @@ inputs:
     required: false
     default: 'false'
   reply:
-    description: 'Ask recipients for a reply: binary | ack | choice. Leave empty for a one-way alert.'
+    description: 'Ask recipients for a reply: binary | ack | choice | text. Leave empty for a one-way alert.'
     required: false
     default: ''
   options:
@@ -51,7 +51,7 @@ inputs:
     required: false
     default: ''
   callback:
-    description: 'URL POSTed the reply when it lands (used with reply=binary|ack|choice).'
+    description: 'URL POSTed the reply when it lands (used with reply=binary|ack|choice|text).'
     required: false
     default: ''
   server:
