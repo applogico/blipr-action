@@ -72,7 +72,7 @@ jobs:
 | `click`    | no       | this workflow run  | URL to open when the notification is tapped. |
 | `icon`     | no       | —                  | URL of an icon image to display. |
 | `markdown` | no       | `false`            | Render the body as Markdown. |
-| `reply`    | no       | —                  | Ask for a reply: `binary`, `ack`, or `choice`. See below. |
+| `reply`    | no       | —                  | Ask for a reply: `binary`, `ack`, `choice` or `text`. See below. |
 | `options`  | no       | —                  | Comma-separated choices (2–5), required when `reply: choice`. |
 | `callback` | no       | —                  | URL POSTed the reply when it lands. |
 | `server`   | no       | `https://blipr.dev`| Base URL of the Blipr / notify server. Point at your own host to self-host. |
@@ -103,7 +103,7 @@ Blipr can ask the recipient a question and collect the answer. The reply is deli
     callback: https://ci.example.com/blipr-hook
 ```
 
-`reply: binary` gives a Yes/No, `reply: ack` a single Acknowledge. The first reply on the topic wins and locks the answer.
+`reply: binary` gives a Yes/No, `reply: ack` a single Acknowledge, `reply: text` a typed answer of up to 120 characters. The first reply on the topic wins and locks the answer.
 
 ## Protected topics
 
